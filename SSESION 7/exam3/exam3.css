@@ -1,0 +1,34 @@
+.main {
+    width: 500px;
+    border: 1px, solid, black;
+    margin: 20px auto;
+}
+
+.specialty {
+    color: #1eff29;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.blur {
+    color: #555;
+    line-height: 1.5;
+}
+
+.main img {
+    width: 100%;
+    display: block;
+}
+
+.info {
+    padding: 15px;
+}
+
+.info h1 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.title {
+    color:rgb(255, 115, 0);
+}

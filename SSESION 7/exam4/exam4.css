@@ -1,0 +1,25 @@
+.services {
+    position: relative;
+    left: 25%;
+    width: 50%;
+    display: flex;              
+    justify-content: center;
+    background-color: #f3f8f6;
+}
+
+.service-box {
+    font-family: Arial, Helvetica, sans-serif;
+    width: 250px;
+    padding: 15px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    background-color: #ffffff;
+    color:#625f5f;
+    font-size: smaller;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.service-box h3 {
+    color: rgb(30,206,255);
+}
